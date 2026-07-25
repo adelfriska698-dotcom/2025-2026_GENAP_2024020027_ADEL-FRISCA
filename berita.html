@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Berita dan Acara - Universitas Handayani Makassar</title>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+
+<body>
+
+
+    <nav class="navbar">
+
+        <div class="nav-container">
+
+            <a href="index.html" class="brand">
+                🎓 Universitas Handayani Makassar
+            </a>
+
+            <button id="navToggle" class="nav-toggle">
+                ☰
+            </button>
+
+            <ul id="navLinks" class="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="about.html">Tentang</a></li>
+
+                <li><a href="prodi.html">Program Studi</a></li>
+
+                <li><a href="berita.html">Berita</a></li>
+
+                <li><a href="galeri.html">Galeri</a></li>
+
+                <li><a href="kontak.html">Kontak</a></li>
+
+                <li>
+                    <a href="pendaftaran.html" class="btn-daftar">
+                        Daftar Sekarang
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </nav>
+
+
+    <style>
+
+        body{
+
+            background:#f4f6f9;
+
+            font-family:Arial, Helvetica, sans-serif;
+
+        }
+
+        .container{
+
+            width:90%;
+
+            max-width:1200px;
+
+            margin:40px auto;
+
+        }
+
+        .judul{
+
+            text-align:center;
+
+            margin-bottom:40px;
+
+        }
+
+        .judul h1{
+
+            color:#2563eb;
+
+            font-size:42px;
+
+            margin-bottom:10px;
+
+        }
+
+        .judul p{
+
+            color:#666;
+
+        }
+
+        .berita{
+
+            display:flex;
+
+            gap:25px;
+
+            background:white;
+
+            padding:20px;
+
+            border-radius:12px;
+
+            margin-bottom:25px;
+
+            box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+            transition:.3s;
+
+        }
+
+        .berita:hover{
+
+            transform:translateY(-5px);
+
+        }
+
+        .berita img{
+
+            width:280px;
+
+            height:180px;
+
+            object-fit:cover;
+
+            border-radius:10px;
+
+        }
+
+        .isi{
+
+            flex:1;
+
+        }
+
+        .isi h2{
+
+            color:#2563eb;
+
+            margin-bottom:10px;
+
+        }
+
+        .tanggal{
+
+            color:#888;
+
+            margin-bottom:15px;
+
+            font-size:14px;
+
+        }
+
+        .isi p{
+
+            color:#555;
+
+            line-height:1.8;
+
+            text-align:justify;
+
+        }
+
+        @media(max-width:768px){
+
+            .berita{
+
+                flex-direction:column;
+
+            }
+
+            .berita img{
+
+                width:100%;
+
+                height:220px;
+
+            }
+
+        }
+
+    </style>
+
+
+    <div class="container">
+
+
+        <div class="judul">
+
+            <h1>
+                Berita dan Acara Kampus
+            </h1>
+
+            <p>
+
+                Informasi terbaru mengenai kegiatan dan aktivitas
+                Universitas Handayani Makassar.
+
+            </p>
+
+        </div>
+
+
+        <div class="berita">
+
+            <img
+                src="assets/img/kegiatan-kampus.png"
+                alt="Kegiatan Universitas Handayani Makassar"
+            >
+
+            <div class="isi">
+
+                <h2>
+                    Kegiatan Akademik dan Kemahasiswaan
+                </h2>
+
+                <div class="tanggal">
+                    📅 2026
+                </div>
+
+                <p>
+
+                    Universitas Handayani Makassar secara aktif menyelenggarakan
+                    berbagai kegiatan akademik dan kemahasiswaan untuk mendukung
+                    pengembangan kompetensi mahasiswa.
+
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="berita">
+
+            <img
+                src="assets/img/wisuda.png"
+                alt="Wisuda Universitas Handayani Makassar"
+            >
+
+            <div class="isi">
+
+                <h2>
+                    Wisuda Universitas Handayani Makassar
+                </h2>
+
+                <div class="tanggal">
+                    📅 2026
+                </div>
+
+                <p>
+
+                    Pelaksanaan wisuda menjadi salah satu momen penting bagi
+                    mahasiswa setelah menyelesaikan proses pendidikan di
+                    Universitas Handayani Makassar.
+
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="berita">
+
+            <img
+                src="assets/img/seminar.jpg"
+                alt="Seminar Universitas Handayani Makassar"
+            >
+
+            <div class="isi">
+
+                <h2>
+                    Seminar dan Pengembangan Kompetensi Mahasiswa
+                </h2>
+
+                <div class="tanggal">
+                    📅 2026
+                </div>
+
+                <p>
+
+                    Berbagai seminar dan kegiatan pengembangan kompetensi
+                    diselenggarakan untuk meningkatkan wawasan mahasiswa
+                    sesuai dengan perkembangan ilmu pengetahuan dan teknologi.
+
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="berita">
+
+            <img
+                src="assets/img/kegiatan.png"
+                alt="Kegiatan Mahasiswa"
+            >
+
+            <div class="isi">
+
+                <h2>
+                    Kegiatan Organisasi dan Mahasiswa
+                </h2>
+
+                <div class="tanggal">
+                    📅 2026
+                </div>
+
+                <p>
+
+                    Mahasiswa Universitas Handayani Makassar aktif dalam
+                    berbagai organisasi dan kegiatan yang mendukung
+                    pengembangan soft skill, kepemimpinan, dan kreativitas.
+
+                </p>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+
+            <div class="footer-col">
+
+                <h3>
+                    Universitas Handayani Makassar
+                </h3>
+
+                <p>
+
+                    Kampus Technopreneurship pertama di Indonesia Timur,
+                    berfokus pada pengembangan teknologi informasi dan
+                    kewirausahaan.
+
+                </p>
+
+                <p>
+
+                    Jl. Adyaksa Baru No.1,
+                    Makassar,
+                    Sulawesi Selatan
+
+                </p>
+
+            </div>
+
+
+            <div class="footer-col">
+
+                <h4>
+                    Menu
+                </h4>
+
+                <a href="index.html">Home</a>
+
+                <a href="about.html">Tentang</a>
+
+                <a href="prodi.html">Program Studi</a>
+
+                <a href="berita.html">Berita</a>
+
+            </div>
+
+
+            <div class="footer-col">
+
+                <h4>
+                    Layanan
+                </h4>
+
+                <a href="galeri.html">Galeri</a>
+
+                <a href="kontak.html">Kontak</a>
+
+                <a href="pendaftaran.html">Pendaftaran</a>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            &copy; 2026 Universitas Handayani Makassar.
+            All rights reserved.
+
+        </div>
+
+    </footer>
+
+
+    <script src="js/jquery.min.js"></script>
+
+    <script src="js/script.js"></script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Program Studi - Universitas Handayani Makassar</title>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+
+<body>
+
+
+    <nav class="navbar">
+
+        <div class="nav-container">
+
+            <a href="index.html" class="brand">
+                🎓 Universitas Handayani Makassar
+            </a>
+
+            <button id="navToggle" class="nav-toggle">
+                ☰
+            </button>
+
+            <ul id="navLinks" class="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="about.html">Tentang</a></li>
+
+                <li><a href="prodi.html">Program Studi</a></li>
+
+                <li><a href="berita.html">Berita</a></li>
+
+                <li><a href="galeri.html">Galeri</a></li>
+
+                <li><a href="kontak.html">Kontak</a></li>
+
+                <li>
+                    <a href="pendaftaran.html" class="btn-daftar">
+                        Daftar Sekarang
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </nav>
+
+
+    <style>
+
+        body{
+            background:#f4f6f9;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        .container{
+            width:90%;
+            max-width:1200px;
+            margin:40px auto;
+        }
+
+        .judul{
+            text-align:center;
+            margin-bottom:40px;
+        }
+
+        .judul h1{
+            color:#2563eb;
+            font-size:42px;
+            margin-bottom:10px;
+        }
+
+        .judul p{
+            color:#666;
+        }
+
+        .prodi{
+
+            display:grid;
+
+            grid-template-columns:
+            repeat(auto-fit,minmax(300px,1fr));
+
+            gap:25px;
+
+        }
+
+        .prodi-card{
+
+            background:#fff;
+
+            border-radius:12px;
+
+            box-shadow:
+            0 5px 15px rgba(0,0,0,.1);
+
+            padding:25px;
+
+            transition:.3s;
+
+        }
+
+        .prodi-card:hover{
+
+            transform:translateY(-6px);
+
+            box-shadow:
+            0 10px 25px rgba(0,0,0,.15);
+
+        }
+
+        .prodi-card h2{
+
+            color:#2563eb;
+
+            margin-bottom:15px;
+
+            font-size:22px;
+
+        }
+
+        .info{
+
+            margin:8px 0;
+
+            color:#555;
+
+        }
+
+        .badge{
+
+            display:inline-block;
+
+            background:#2563eb;
+
+            color:white;
+
+            padding:6px 12px;
+
+            border-radius:20px;
+
+            font-size:14px;
+
+            margin-top:10px;
+
+        }
+
+        .deskripsi{
+
+            margin-top:15px;
+
+            color:#666;
+
+            line-height:1.7;
+
+            text-align:justify;
+
+        }
+
+    </style>
+
+
+    <div class="container">
+
+
+        <div class="judul">
+
+            <h1>
+                Program Studi
+            </h1>
+
+            <p>
+
+                Universitas Handayani Makassar menyediakan berbagai
+                program studi untuk mendukung pengembangan kompetensi
+                dan karier mahasiswa.
+
+            </p>
+
+        </div>
+
+
+        <div class="prodi">
+
+            <div class="prodi-card">
+
+                <h2>
+                    S1 Teknik Informatika
+                </h2>
+
+                <div class="info">
+
+                    <b>Jenjang:</b>
+                    Sarjana (S1)
+
+                </div>
+
+                <div class="info">
+
+                    <b>Bidang:</b>
+                    Teknologi Informasi
+
+                </div>
+
+                <span class="badge">
+                    Program Unggulan
+                </span>
+
+                <p class="deskripsi">
+
+                    Program studi yang mempelajari pengembangan perangkat
+                    lunak, pemrograman, kecerdasan buatan, jaringan komputer,
+                    dan teknologi informasi.
+
+                </p>
+
+            </div>
+
+            <div class="prodi-card">
+
+                <h2>
+                    S1 Sistem Komputer
+                </h2>
+
+                <div class="info">
+
+                    <b>Jenjang:</b>
+                    Sarjana (S1)
+
+                </div>
+
+                <div class="info">
+
+                    <b>Bidang:</b>
+                    Komputer dan Teknologi
+
+                </div>
+
+                <span class="badge">
+                    Program Unggulan
+                </span>
+
+                <p class="deskripsi">
+
+                    Mempelajari perangkat keras komputer, sistem digital,
+                    jaringan, sistem tertanam, dan integrasi antara perangkat
+                    keras dan perangkat lunak.
+
+                </p>
+
+            </div>
+
+            <div class="prodi-card">
+
+                <h2>
+                    S1 Sistem Informasi
+                </h2>
+
+                <div class="info">
+
+                    <b>Jenjang:</b>
+                    Sarjana (S1)
+
+                </div>
+
+                <div class="info">
+
+                    <b>Bidang:</b>
+                    Sistem Informasi
+
+                </div>
+
+                <span class="badge">
+                    Program Unggulan
+                </span>
+
+                <p class="deskripsi">
+
+                    Menggabungkan teknologi informasi dengan manajemen
+                    untuk membantu organisasi mengelola data dan sistem
+                    informasi secara efektif.
+
+                </p>
+
+            </div>
+
+            <div class="prodi-card">
+
+                <h2>
+                    S1 Pendidikan Teknologi Informasi
+                </h2>
+
+                <div class="info">
+
+                    <b>Jenjang:</b>
+                    Sarjana (S1)
+
+                </div>
+
+                <div class="info">
+
+                    <b>Bidang:</b>
+                    Pendidikan dan Teknologi
+
+                </div>
+
+                <span class="badge">
+                    Program Studi
+                </span>
+
+                <p class="deskripsi">
+
+                    Mempersiapkan calon pendidik yang memiliki kompetensi
+                    dalam bidang teknologi informasi dan pendidikan.
+
+                </p>
+
+            </div>
+
+
+            <div class="prodi-card">
+
+                <h2>
+                    S1 Administrasi Publik
+                </h2>
+
+                <div class="info">
+
+                    <b>Jenjang:</b>
+                    Sarjana (S1)
+
+                </div>
+
+                <div class="info">
+
+                    <b>Bidang:</b>
+                    Administrasi Pemerintahan
+
+                </div>
+
+                <span class="badge">
+                    Program Studi
+                </span>
+
+                <p class="deskripsi">
+
+                    Mempelajari pengelolaan administrasi pemerintahan,
+                    pelayanan publik, kebijakan publik, dan tata kelola
+                    organisasi.
+
+                </p>
+
+            </div>
+
+
+            <div class="prodi-card">
+
+                <h2>
+                    S1 Hukum
+                </h2>
+
+                <div class="info">
+
+                    <b>Jenjang:</b>
+                    Sarjana (S1)
+
+                </div>
+
+                <div class="info">
+
+                    <b>Bidang:</b>
+                    Ilmu Hukum
+
+                </div>
+
+                <span class="badge">
+                    Program Studi
+                </span>
+
+                <p class="deskripsi">
+
+                    Mempelajari ilmu hukum, peraturan perundang-undangan,
+                    hukum nasional, serta berbagai aspek hukum dalam
+                    kehidupan masyarakat.
+
+                </p>
+
+            </div>
+
+
+            <div class="prodi-card">
+
+                <h2>
+                    S1 Kewirausahaan
+                </h2>
+
+                <div class="info">
+
+                    <b>Jenjang:</b>
+                    Sarjana (S1)
+
+                </div>
+
+                <div class="info">
+
+                    <b>Bidang:</b>
+                    Bisnis dan Kewirausahaan
+
+                </div>
+
+                <span class="badge">
+                    Program Studi
+                </span>
+
+                <p class="deskripsi">
+
+                    Mempersiapkan mahasiswa untuk mengembangkan ide bisnis,
+                    inovasi, kreativitas, dan kemampuan membangun usaha
+                    berbasis teknologi.
+
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+
+            <div class="footer-col">
+
+                <h3>
+                    Universitas Handayani Makassar
+                </h3>
+
+                <p>
+
+                    Kampus Technopreneurship pertama di Indonesia Timur,
+                    berfokus pada pengembangan teknologi informasi dan
+                    kewirausahaan.
+
+                </p>
+
+                <p>
+
+                    Jl. Adyaksa Baru No.1,
+                    Makassar,
+                    Sulawesi Selatan
+
+                </p>
+
+            </div>
+
+
+            <div class="footer-col">
+
+                <h4>
+                    Menu
+                </h4>
+
+                <a href="index.html">Home</a>
+
+                <a href="about.html">Tentang</a>
+
+                <a href="prodi.html">Program Studi</a>
+
+                <a href="berita.html">Berita</a>
+
+            </div>
+
+
+            <div class="footer-col">
+
+                <h4>
+                    Layanan
+                </h4>
+
+                <a href="galeri.html">Galeri</a>
+
+                <a href="kontak.html">Kontak</a>
+
+                <a href="pendaftaran.html">Pendaftaran</a>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            &copy; 2026 Universitas Handayani Makassar.
+            All rights reserved.
+
+        </div>
+
+    </footer>
+
+
+    <script src="js/jquery.min.js"></script>
+
+    <script src="js/script.js"></script>
+
+
+</body>
+
+</html>

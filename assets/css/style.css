@@ -1,0 +1,276 @@
+/* ===== VARIABEL WARNA & FONT ===== */
+
+:root{
+
+    --biru-utama:#1e40af;
+    --biru-terang:#2563eb;
+    --emas:#d4a017;
+    --abu-teks:#4b5563;
+    --abu-bg:#f4f6f9;
+    --putih:#ffffff;
+    --radius:14px;
+    --bayangan:0 8px 24px rgba(30,64,175,.08);
+
+}
+
+*{
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin:0;
+    padding:0;
+    background:var(--abu-bg);
+    color:#1f2937;
+    line-height:1.6;
+
+}
+
+a{
+    text-decoration:none;
+}
+
+/* ===== NAVBAR ===== */
+
+.navbar{
+
+    background:linear-gradient(135deg, var(--biru-utama), var(--biru-terang));
+    position:sticky;
+    top:0;
+    z-index:100;
+    transition:.3s;
+
+}
+
+.navbar.scrolled{
+    box-shadow:0 4px 20px rgba(0,0,0,.15);
+}
+
+.nav-container{
+
+    max-width:1200px;
+    margin:0 auto;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:14px 25px;
+
+}
+
+.brand{
+
+    color:var(--putih);
+    font-size:20px;
+    font-weight:700;
+    letter-spacing:.3px;
+
+}
+
+.nav-toggle{
+
+    display:none;
+    background:none;
+    border:none;
+    color:var(--putih);
+    font-size:26px;
+    cursor:pointer;
+
+}
+
+.nav-links{
+
+    list-style:none;
+    display:flex;
+    align-items:center;
+    gap:8px;
+    margin:0;
+    padding:0;
+
+}
+
+.nav-links li a{
+
+    color:rgba(255,255,255,.9);
+    font-weight:600;
+    font-size:15px;
+    padding:10px 14px;
+    border-radius:8px;
+    transition:.2s;
+    display:inline-block;
+
+}
+
+.nav-links li a:hover{
+
+    background:rgba(255,255,255,.15);
+    color:var(--putih);
+
+}
+
+.nav-links li a.btn-daftar{
+
+    background:var(--emas);
+    color:#1f2937;
+    padding:10px 18px;
+    font-weight:700;
+
+}
+
+.nav-links li a.btn-daftar:hover{
+    background:#c1920f;
+    color:#1f2937;
+}
+
+@media(max-width:900px){
+
+    .nav-toggle{
+        display:block;
+    }
+
+    .nav-links{
+
+        position:absolute;
+        top:100%;
+        left:0;
+        right:0;
+        background:var(--biru-utama);
+        flex-direction:column;
+        align-items:stretch;
+        max-height:0;
+        overflow:hidden;
+        transition:.3s;
+        gap:0;
+
+    }
+
+    .nav-links.active{
+        max-height:500px;
+        padding:10px 0;
+    }
+
+    .nav-links li{
+        width:100%;
+    }
+
+    .nav-links li a{
+        display:block;
+        padding:14px 25px;
+        border-radius:0;
+    }
+
+}
+
+/* ===== KONTEN UMUM ===== */
+
+.container{
+
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:20px;
+
+}
+
+.judul{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.judul h1{
+    font-size:38px;
+    color:var(--biru-utama);
+    margin-bottom:10px;
+}
+
+.judul p{
+    color:var(--abu-teks);
+}
+
+.card{
+
+    background:var(--putih);
+    padding:25px;
+    border-radius:var(--radius);
+    box-shadow:var(--bayangan);
+    transition:.25s;
+
+}
+
+.card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 14px 30px rgba(30,64,175,.15);
+}
+
+.card h3{
+    color:var(--biru-utama);
+    margin-bottom:10px;
+}
+
+.card p{
+    color:var(--abu-teks);
+}
+
+/* ===== FOOTER ===== */
+
+.site-footer{
+
+    background:#111827;
+    color:#d1d5db;
+    margin-top:60px;
+
+}
+
+.footer-container{
+
+    max-width:1200px;
+    margin:0 auto;
+    padding:40px 25px;
+    display:grid;
+    grid-template-columns:2fr 1fr 1fr;
+    gap:30px;
+
+}
+
+.footer-col h3, .footer-col h4{
+    color:var(--putih);
+    margin-bottom:14px;
+}
+
+.footer-col p{
+    font-size:14px;
+    color:#9ca3af;
+}
+
+.footer-col a{
+
+    display:block;
+    color:#9ca3af;
+    font-size:14px;
+    margin-bottom:8px;
+    transition:.2s;
+
+}
+
+.footer-col a:hover{
+    color:var(--emas);
+}
+
+.footer-bottom{
+
+    text-align:center;
+    padding:16px;
+    border-top:1px solid #1f2937;
+    font-size:13px;
+    color:#6b7280;
+
+}
+
+@media(max-width:800px){
+
+    .footer-container{
+        grid-template-columns:1fr;
+    }
+
+}

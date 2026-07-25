@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kontak - Universitas Handayani Makassar</title>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+
+<body>
+
+
+    <nav class="navbar">
+
+        <div class="nav-container">
+
+            <a href="index.html" class="brand">
+                🎓 Universitas Handayani Makassar
+            </a>
+
+            <button id="navToggle" class="nav-toggle">
+                ☰
+            </button>
+
+            <ul id="navLinks" class="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="about.html">Tentang</a></li>
+
+                <li><a href="prodi.html">Program Studi</a></li>
+
+                <li><a href="berita.html">Berita</a></li>
+
+                <li><a href="galeri.html">Galeri</a></li>
+
+                <li><a href="kontak.html">Kontak</a></li>
+
+                <li>
+                    <a href="pendaftaran.html" class="btn-daftar">
+                        Daftar Sekarang
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </nav>
+
+
+    <style>
+
+        body{
+
+            background:#f4f6f9;
+
+            font-family:Arial, Helvetica, sans-serif;
+
+        }
+
+        .container{
+
+            width:90%;
+
+            max-width:1100px;
+
+            margin:40px auto;
+
+        }
+
+        .judul{
+
+            text-align:center;
+
+            margin-bottom:40px;
+
+        }
+
+        .judul h1{
+
+            font-size:40px;
+
+            color:#2563eb;
+
+        }
+
+        .judul p{
+
+            color:#666;
+
+            margin-top:10px;
+
+        }
+
+        .kontak{
+
+            display:grid;
+
+            grid-template-columns:
+            repeat(auto-fit,minmax(280px,1fr));
+
+            gap:25px;
+
+            margin-bottom:40px;
+
+        }
+
+        .kontak-card{
+
+            background:white;
+
+            padding:30px;
+
+            border-radius:12px;
+
+            box-shadow:
+            0 5px 15px rgba(0,0,0,.08);
+
+            transition:.3s;
+
+        }
+
+        .kontak-card:hover{
+
+            transform:translateY(-5px);
+
+        }
+
+        .kontak-card h3{
+
+            color:#2563eb;
+
+            margin-bottom:15px;
+
+        }
+
+        .kontak-card p{
+
+            line-height:1.8;
+
+            color:#555;
+
+        }
+
+        .form-box{
+
+            background:white;
+
+            padding:35px;
+
+            border-radius:12px;
+
+            box-shadow:
+            0 5px 15px rgba(0,0,0,.08);
+
+            max-width:700px;
+
+            margin:0 auto;
+
+        }
+
+        .form-box h2{
+
+            color:#2563eb;
+
+            margin-bottom:20px;
+
+            text-align:center;
+
+        }
+
+        .form-box label{
+
+            display:block;
+
+            margin-bottom:6px;
+
+            color:#333;
+
+            font-weight:bold;
+
+        }
+
+        .form-box input,
+
+        .form-box textarea{
+
+            width:100%;
+
+            padding:12px;
+
+            margin-bottom:18px;
+
+            border:1px solid #ccc;
+
+            border-radius:8px;
+
+            font-size:15px;
+
+            font-family:inherit;
+
+        }
+
+        .form-box textarea{
+
+            min-height:120px;
+
+            resize:vertical;
+
+        }
+
+        .form-box button{
+
+            width:100%;
+
+            padding:12px;
+
+            background:#2563eb;
+
+            color:white;
+
+            border:none;
+
+            border-radius:8px;
+
+            font-size:16px;
+
+            cursor:pointer;
+
+        }
+
+        .form-box button:hover{
+
+            background:#1d4ed8;
+
+        }
+
+        .map-box{
+
+            margin-top:35px;
+
+            background:white;
+
+            padding:25px;
+
+            border-radius:12px;
+
+            box-shadow:
+            0 5px 15px rgba(0,0,0,.08);
+
+            text-align:center;
+
+        }
+
+        .map-box h2{
+
+            color:#2563eb;
+
+            margin-bottom:15px;
+
+        }
+
+        .map-box iframe{
+
+            width:100%;
+
+            height:300px;
+
+            border:0;
+
+            border-radius:10px;
+
+        }
+
+    </style>
+
+
+    <div class="container">
+
+
+        <div class="judul">
+
+            <h1>
+                Hubungi Kami
+            </h1>
+
+            <p>
+
+                Informasi kontak Universitas Handayani Makassar.
+
+            </p>
+
+        </div>
+
+
+        <div class="kontak">
+
+
+            <div class="kontak-card">
+
+                <h3>
+                    📍 Alamat
+                </h3>
+
+                <p>
+
+                    Jl. Adyaksa Baru No. 1,
+                    Makassar,
+                    Sulawesi Selatan
+
+                </p>
+
+            </div>
+
+
+            <div class="kontak-card">
+
+                <h3>
+                    📧 Email
+                </h3>
+
+                <p>
+
+                   info@handayani.ac.id
+
+                </p>
+
+            </div>
+
+
+            <div class="kontak-card">
+
+                <h3>
+                    ☎ Telepon
+                </h3>
+
+                <p>
+
+                    Informasi kontak resmi
+                    Universitas Handayani Makassar.
+
+                </p>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="form-box">
+
+            <h2>
+                Kirim Pesan
+            </h2>
+
+            <form id="formKontak">
+
+
+                <label>
+                    Nama Lengkap
+                </label>
+
+                <input
+                    type="text"
+                    id="nama"
+                    placeholder="Masukkan nama lengkap"
+                    required
+                >
+
+
+                <label>
+                    Email
+                </label>
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Masukkan email"
+                    required
+                >
+
+
+                <label>
+                    Pesan
+                </label>
+
+                <textarea
+                    id="pesan"
+                    placeholder="Tulis pesan kamu..."
+                    required
+                ></textarea>
+
+
+                <button type="submit">
+                    Kirim Pesan
+                </button>
+
+
+            </form>
+
+        </div>
+
+        <div class="map-box">
+
+            <h2>
+                📍 Lokasi Kampus
+            </h2>
+
+            <p>
+
+                Universitas Handayani Makassar
+
+            </p>
+
+            <iframe
+                src="https://www.google.com/maps?q=Universitas%20Handayani%20Makassar&output=embed"
+                loading="lazy">
+            </iframe>
+
+        </div>
+
+
+    </div>
+
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+
+            <div class="footer-col">
+
+                <h3>
+                    Universitas Handayani Makassar
+                </h3>
+
+                <p>
+
+                    Kampus Technopreneurship pertama di Indonesia Timur,
+                    berfokus pada pengembangan teknologi informasi dan
+                    kewirausahaan.
+
+                </p>
+
+                <p>
+
+                    Jl. Adyaksa Baru No.1,
+                    Makassar,
+                    Sulawesi Selatan
+
+                </p>
+
+            </div>
+
+
+            <div class="footer-col">
+
+                <h4>
+                    Menu
+                </h4>
+
+                <a href="index.html">Home</a>
+
+                <a href="about.html">Tentang</a>
+
+                <a href="prodi.html">Program Studi</a>
+
+                <a href="berita.html">Berita</a>
+
+            </div>
+
+
+            <div class="footer-col">
+
+                <h4>
+                    Layanan
+                </h4>
+
+                <a href="galeri.html">Galeri</a>
+
+                <a href="kontak.html">Kontak</a>
+
+                <a href="pendaftaran.html">Pendaftaran</a>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            &copy; 2026 Universitas Handayani Makassar.
+            All rights reserved.
+
+        </div>
+
+    </footer>
+
+
+    <script src="js/jquery.min.js"></script>
+
+    <script src="js/script.js"></script>
+
+
+</body>
+
+</html>

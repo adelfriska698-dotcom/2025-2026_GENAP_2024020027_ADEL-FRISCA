@@ -1,9 +1,646 @@
-<!DOCTYPE HTML>
-<html>
-<head><title>Contoh</title></head>
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Universitas Handayani Makassar</title>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+
 <body>
-<h2 style="color": blue;">
-   Teknik Informatika
-</h2>
+
+
+    <nav class="navbar">
+
+        <div class="nav-container">
+
+            <a href="index.html" class="brand">
+                🎓 Universitas Handayani Makassar
+            </a>
+
+            <button id="navToggle" class="nav-toggle">
+                ☰
+            </button>
+
+            <ul id="navLinks" class="nav-links">
+
+                <li>
+                    <a href="index.html">
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a href="about.html">
+                        Tentang
+                    </a>
+                </li>
+
+                <li>
+                    <a href="prodi.html">
+                        Program Studi
+                    </a>
+                </li>
+
+                <li>
+                    <a href="berita.html">
+                        Berita
+                    </a>
+                </li>
+
+                <li>
+                    <a href="galeri.html">
+                        Galeri
+                    </a>
+                </li>
+
+                <li>
+                    <a href="kontak.html">
+                        Kontak
+                    </a>
+                </li>
+
+                <li>
+                    <a href="pendaftaran.html" class="btn-daftar">
+                        Daftar Sekarang
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </nav>
+
+
+    <style>
+
+        .fakta{
+
+    margin-top:60px;
+
+    padding:40px 20px;
+
+    background:white;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+
+}
+
+.fakta-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(4,1fr);
+
+    gap:20px;
+
+    margin-top:30px;
+
+}
+
+.fakta-card{
+
+    text-align:center;
+
+    padding:25px;
+
+    background:#f4f6f9;
+
+    border-radius:12px;
+
+    transition:.3s;
+
+}
+
+.fakta-card:hover{
+
+    transform:translateY(-6px);
+
+}
+
+.fakta-icon{
+
+    font-size:35px;
+
+    margin-bottom:10px;
+
+}
+
+.fakta-card h3{
+
+    font-size:32px;
+
+    color:#2563eb;
+
+    margin:5px 0;
+
+}
+
+.fakta-card p{
+
+    color:#666;
+
+    margin:0;
+
+}
+
+@media(max-width:800px){
+
+    .fakta-grid{
+
+        grid-template-columns:
+        repeat(2,1fr);
+
+    }
+
+}
+
+@media(max-width:500px){
+
+    .fakta-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+         .hero-label{
+
+            color:#d4a017;
+
+            font-weight:bold;
+
+             letter-spacing:2px;
+
+            margin-bottom:10px;
+
+        }
+
+        .hero-buttons{
+
+    display:flex;
+
+    gap:15px;
+
+    margin-top:25px;
+
+    flex-wrap:wrap;
+
+         }
+
+           .btn-primary{
+
+           background:#2563eb;
+
+        color:white;
+   
+            padding:13px 22px;
+
+           border-radius:8px;
+
+               font-weight:bold;
+
+          transition:.3s;
+
+        }
+
+       .btn-primary:hover{
+
+           background:#1e40af;
+
+           transform:translateY(-3px);
+
+        }
+
+        .btn-secondary{
+ 
+            border:2px solid #2563eb;
+
+            color:#2563eb;
+ 
+            padding:11px 22px;
+
+            border-radius:8px;
+
+            font-weight:bold;
+
+            transition:.3s;
+
+        }
+
+        .btn-secondary:hover{
+
+            background:#2563eb;
+
+            color:white;
+
+        }
+
+        body{
+            background:#f4f6f9;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        .container{
+            width:90%;
+            max-width:1200px;
+            margin:40px auto;
+        }
+
+        .hero{
+
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+            gap:40px;
+
+            background:white;
+
+            border-radius:15px;
+
+            padding:40px;
+
+            box-shadow:0 5px 20px rgba(0,0,0,.1);
+
+        }
+
+        .hero-text{
+            flex:1;
+        }
+
+        .hero-text h1{
+
+            font-size:45px;
+
+            color:#2563eb;
+
+            margin-bottom:20px;
+
+        }
+
+        .hero-text p{
+
+            font-size:18px;
+
+            color:#555;
+
+            line-height:1.8;
+
+            text-align:justify;
+
+        }
+
+        .hero img{
+
+            width:500px;
+
+            border-radius:12px;
+
+            box-shadow:0 10px 25px rgba(0,0,0,.2);
+
+        }
+
+        .info{
+
+            display:grid;
+
+            grid-template-columns:repeat(3,1fr);
+
+            gap:20px;
+
+            margin-top:40px;
+
+        }
+
+        .home-card{
+
+            background:white;
+
+            padding:25px;
+
+            border-radius:12px;
+
+            box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+            transition:.3s;
+
+        }
+
+        .home-card:hover{
+
+            transform:translateY(-5px);
+
+        }
+
+        .home-card h3{
+
+            color:#2563eb;
+
+            margin-bottom:10px;
+
+        }
+
+        .home-card p{
+
+            color:#666;
+
+            line-height:1.6;
+
+        }
+
+        @media(max-width:900px){
+
+            .hero{
+
+                flex-direction:column;
+
+            }
+
+            .hero img{
+
+                width:100%;
+
+            }
+
+            .info{
+
+                grid-template-columns:1fr;
+
+            }
+
+        }
+
+    </style>
+
+
+    <div class="container">
+
+
+        <div class="hero">
+
+
+            <div class="hero-text">
+
+                 <p class="hero-label">
+                   🎓 SELAMAT DATANG DI
+               </p>
+
+
+                <h1>
+                    Universitas Handayani Makassar
+                </h1>
+
+
+                <p>
+
+                    Universitas Handayani Makassar merupakan perguruan tinggi
+                    yang berkomitmen menghasilkan lulusan yang unggul, inovatif,
+                    profesional, serta mampu bersaing di era digital melalui
+                    pendidikan, penelitian, dan pengabdian kepada masyarakat.
+
+                    Membangun generasi unggul, inovatif,
+                    profesional, dan berjiwa technopreneurship
+                    di era digital.
+
+                </p>
+
+
+            </div>
+
+
+            <img
+                src="assets/img/kampus.jpg"
+                alt="Universitas Handayani Makassar"
+            >
+
+
+        </div>
+
+
+        <div class="info">
+
+
+            <div class="home-card">
+
+                <h3>
+                    🎓 Program Studi
+                </h3>
+
+                <p>
+
+                    Berbagai program studi yang didukung oleh tenaga pengajar
+                    profesional dan kurikulum yang mengikuti perkembangan zaman.
+
+                </p>
+
+            </div>
+
+
+            <div class="home-card">
+
+                <h3>
+                    📰 Berita Kampus
+                </h3>
+
+                <p>
+
+                    Informasi kegiatan akademik, seminar, lomba, dan berbagai
+                    kegiatan terbaru Universitas Handayani Makassar.
+
+                </p>
+
+            </div>
+
+
+            <div class="home-card">
+
+                <h3>
+                    📖 Pendaftaran
+                </h3>
+
+                <p>
+
+                    Informasi pendaftaran mahasiswa baru dan berbagai program
+                    studi yang tersedia di Universitas Handayani Makassar.
+
+                </p>
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+<section class="fakta">
+
+    <div class="section-title">
+
+         <h2>Universitas Handayani Makassar dalam Angka</h2>
+
+         <p>
+             Sekilas informasi mengenai Universitas Handayani Makassar.
+         </p>
+
+    </div>
+
+    <div class="fakta-grid">
+
+        <div class="fakta-card">
+
+            <div class="fakta-icon">🎓</div>
+
+            <h3>30+</h3>
+
+            <p>Tahun Pengalaman</p>
+
+        </div>
+
+
+        <div class="fakta-card">
+
+            <div class="fakta-icon">📚</div>
+
+            <h3>10+</h3>
+
+            <p>Program Studi</p>
+
+        </div>
+
+
+        <div class="fakta-card">
+
+            <div class="fakta-icon">👩‍🎓</div>
+
+            <h3>1000+</h3>
+
+            <p>Mahasiswa</p>
+
+        </div>
+
+
+        <div class="fakta-card">
+
+            <div class="fakta-icon">👨‍🏫</div>
+
+            <h3>50+</h3>
+
+            <p>Dosen Profesional</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+
+            <div class="footer-col">
+
+                <h3>
+                    Universitas Handayani Makassar
+                </h3>
+
+                <p>
+
+                    Kampus Technopreneurship pertama di Indonesia Timur,
+                    berfokus pada pengembangan teknologi informasi dan
+                    kewirausahaan.
+
+                </p>
+
+                <p>
+
+                    Jl. Adyaksa Baru No.1,
+                    Makassar,
+                    Sulawesi Selatan
+
+                </p>
+
+            </div>
+
+
+            <div class="footer-col">
+
+                <h4>
+                    Menu
+                </h4>
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a href="about.html">
+                    Tentang
+                </a>
+
+                <a href="prodi.html">
+                    Program Studi
+                </a>
+
+                <a href="berita.html">
+                    Berita
+                </a>
+
+            </div>
+
+
+            <div class="footer-col">
+
+                <h4>
+                    Layanan
+                </h4>
+
+                <a href="galeri.html">
+                    Galeri
+                </a>
+
+                <a href="kontak.html">
+                    Kontak
+                </a>
+
+                <a href="pendaftaran.html">
+                    Pendaftaran
+                </a>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            &copy; 2026 Universitas Handayani Makassar.
+            All rights reserved.
+
+        </div>
+
+    </footer>
+
+
+    <script src="js/jquery.min.js"></script>
+
+    <script src="js/script.js"></script>
+
+
 </body>
+
 </html>

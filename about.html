@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tentang - Universitas Handayani Makassar</title>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+
+<body>
+
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <div class="nav-container">
+
+            <a href="index.html" class="brand">
+                🎓 Universitas Handayani Makassar
+            </a>
+
+            <button id="navToggle" class="nav-toggle">
+                ☰
+            </button>
+
+            <ul id="navLinks" class="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="about.html">Tentang</a></li>
+
+                <li><a href="prodi.html">Program Studi</a></li>
+
+                <li><a href="berita.html">Berita</a></li>
+
+                <li><a href="galeri.html">Galeri</a></li>
+
+                <li><a href="kontak.html">Kontak</a></li>
+
+                <li>
+                    <a href="pendaftaran.html" class="btn-daftar">
+                        Daftar Sekarang
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </nav>
+
+
+    <!-- CSS KHUSUS HALAMAN TENTANG -->
+
+    <style>
+
+        body{
+            background:#f4f6f9;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        .container{
+            width:90%;
+            max-width:1200px;
+            margin:40px auto;
+        }
+
+        .judul{
+            text-align:center;
+            margin-bottom:40px;
+        }
+
+        .judul h1{
+            color:#2563eb;
+            font-size:42px;
+            margin-bottom:10px;
+        }
+
+        .judul p{
+            color:#666;
+        }
+
+        .sejarah{
+
+            background:white;
+
+            padding:30px;
+
+            border-radius:12px;
+
+            box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+            margin-bottom:35px;
+
+        }
+
+        .sejarah h2{
+
+            color:#2563eb;
+
+            margin-bottom:15px;
+
+        }
+
+        .sejarah p{
+
+            line-height:1.8;
+
+            text-align:justify;
+
+            color:#555;
+
+        }
+
+        .box{
+
+            display:grid;
+
+            grid-template-columns:1fr 1fr;
+
+            gap:25px;
+
+        }
+
+        .about-card{
+
+            background:white;
+
+            padding:30px;
+
+            border-radius:12px;
+
+            box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+        }
+
+        .about-card h2{
+
+            color:#2563eb;
+
+            margin-bottom:20px;
+
+        }
+
+        .about-card p,
+        .about-card li{
+
+            line-height:1.8;
+
+            color:#555;
+
+        }
+
+        .about-card ul{
+
+            padding-left:20px;
+
+        }
+
+        .pimpinan{
+
+            margin-top:40px;
+
+        }
+
+        .pimpinan h2{
+
+            text-align:center;
+
+            color:#2563eb;
+
+            margin-bottom:30px;
+
+            font-size:34px;
+
+        }
+
+        .profil{
+
+            display:grid;
+
+            grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+
+            gap:30px;
+
+        }
+
+        .profil-card{
+
+            background:white;
+
+            padding:25px;
+
+            border-radius:12px;
+
+            box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+            text-align:center;
+
+            transition:.3s;
+
+        }
+
+        .profil-card:hover{
+
+            transform:translateY(-5px);
+
+        }
+
+        .profil-card img{
+
+            width:170px;
+
+            height:170px;
+
+            object-fit:cover;
+
+            border-radius:50%;
+
+            border:5px solid #2563eb;
+
+            margin-bottom:20px;
+
+        }
+
+        .profil-card h3{
+
+            color:#2563eb;
+
+            margin-bottom:8px;
+
+        }
+
+        .profil-card h4{
+
+            color:#666;
+
+            margin-bottom:15px;
+
+        }
+
+        .profil-card p{
+
+            line-height:1.8;
+
+            color:#555;
+
+            text-align:justify;
+
+        }
+
+        @media(max-width:800px){
+
+            .box{
+
+                grid-template-columns:1fr;
+
+            }
+
+        }
+
+    </style>
+
+
+    <!-- ISI HALAMAN TENTANG -->
+
+    <div class="container">
+
+
+        <div class="judul">
+
+            <h1>
+                Tentang Universitas Handayani Makassar
+            </h1>
+
+            <p>
+                Mengenal sejarah, visi dan misi Universitas Handayani Makassar.
+            </p>
+
+        </div>
+
+
+        <div class="sejarah">
+
+            <h2>
+                📖 Sejarah
+            </h2>
+
+            <p>
+
+                Universitas Handayani Makassar bermula dari Yayasan Pendidikan
+                Handayani yang didirikan pada tahun 1996. Seiring dengan
+                perkembangan pendidikan dan teknologi, institusi ini terus
+                berkembang hingga menjadi Universitas Handayani Makassar.
+
+                Universitas Handayani Makassar berkomitmen untuk menghasilkan
+                lulusan yang kompeten, profesional, inovatif, dan mampu
+                beradaptasi dengan perkembangan teknologi informasi.
+
+            </p>
+
+        </div>
+
+
+        <div class="box">
+
+
+            <div class="about-card">
+
+                <h2>
+                    🎯 Visi
+                </h2>
+
+                <p>
+
+                    Menjadi universitas unggul yang menghasilkan sumber daya
+                    manusia berjiwa technopreneurship serta mampu berdaya saing
+                    di tingkat nasional dan global.
+
+                </p>
+
+            </div>
+
+
+            <div class="about-card">
+
+                <h2>
+                    🚀 Misi
+                </h2>
+
+                <ul>
+
+                    <li>
+                        Menyelenggarakan pendidikan berkualitas berbasis teknologi.
+                    </li>
+
+                    <li>
+                        Menumbuhkan jiwa kewirausahaan pada mahasiswa.
+                    </li>
+
+                    <li>
+                        Melaksanakan penelitian dan pengabdian kepada masyarakat.
+                    </li>
+
+                    <li>
+                        Membangun kerja sama dengan berbagai pihak.
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="pimpinan">
+
+
+            <h2>
+                Profil Pimpinan Universitas
+            </h2>
+
+
+            <div class="profil">
+
+
+                <div class="profil-card">
+
+                    <img
+                        src="assets/img/rektor.jpeg"
+                        alt="Rektor Universitas Handayani Makassar"
+                    >
+
+                    <h3>
+                        Dr. Drs. Nasrullah, M.Si., M.Kom
+                    </h3>
+
+                    <h4>
+                        Rektor Universitas Handayani Makassar
+                    </h4>
+
+                    <p>
+
+                        Memimpin Universitas Handayani Makassar dalam
+                        mewujudkan perguruan tinggi yang unggul, inovatif,
+                        dan berdaya saing.
+
+                    </p>
+
+                </div>
+
+
+                <div class="profil-card">
+
+                    <img
+                        src="assets/img/Dekan Fakultas Ilmu Komputer.jpeg"
+                        alt="Dekan Fakultas Ilmu Komputer"
+                    >
+
+                    <h3>
+                        Dr. Ir. Respaty Namruddin, S.Kom., M.T.
+                    </h3>
+
+                    <h4>
+                        Dekan Fakultas Ilmu Komputer
+                    </h4>
+
+                    <p>
+
+                        Mengembangkan kualitas pendidikan di lingkungan
+                        Fakultas Ilmu Komputer melalui kurikulum yang adaptif
+                        terhadap perkembangan teknologi.
+
+                    </p>
+
+                </div>
+
+                      <div class="profil-card">
+
+                    <img
+                        src="assets/img/Dekan Fakultas Hukum dan Ilmu Sosial (FHIS).jpeg"
+                        alt="Dekan Fakultas Hukum dan Ilmu Sosial (FHIS)"
+                    >
+
+                    <h3>
+                       Dr. Herman, S.H., M.H.,
+                    </h3>
+
+                    <h4>
+                      Dekan Fakultas Hukum dan Ilmu Sosial (FHIS)
+                    </h4>
+
+                    <p>
+
+                       Mengembangkan pendidikan hukum dan sosial yang unggul, berintegritas, serta adaptif terhadap perkembangan ekosistem digital.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+
+            <div class="footer-col">
+
+                <h3>
+                    Universitas Handayani Makassar
+                </h3>
+
+                <p>
+                    Kampus Technopreneurship pertama di Indonesia Timur,
+                    berfokus pada pengembangan teknologi informasi dan
+                    kewirausahaan.
+                </p>
+
+                <p>
+                    Jl. Adyaksa Baru No.1,
+                    Makassar,
+                    Sulawesi Selatan
+                </p>
+
+            </div>
+
+
+            <div class="footer-col">
+
+                <h4>
+                    Menu
+                </h4>
+
+                <a href="index.html">Home</a>
+
+                <a href="about.html">Tentang</a>
+
+                <a href="prodi.html">Program Studi</a>
+
+                <a href="berita.html">Berita</a>
+
+            </div>
+
+
+            <div class="footer-col">
+
+                <h4>
+                    Layanan
+                </h4>
+
+                <a href="galeri.html">Galeri</a>
+
+                <a href="kontak.html">Kontak</a>
+
+                <a href="pendaftaran.html">Pendaftaran</a>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            &copy; 2026 Universitas Handayani Makassar.
+            All rights reserved.
+
+        </div>
+
+    </footer>
+
+
+    <script src="js/jquery.min.js"></script>
+
+    <script src="js/script.js"></script>
+
+
+</body>
+
+</html>
